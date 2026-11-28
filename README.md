@@ -27,8 +27,8 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━
 
-_**Wᴇ Aʀᴇ Aᴠᴀɪʟᴀʙʟᴇ Oɴ Tᴇʟᴇɢʀᴀᴍ 
-       [𝐒𝐥𝐨𝐩𝐤 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫](https://telegram.me)**_
+_**Wᴇ Aʀᴇ Aᴠᴀɪʟᴀʙʟᴇ Oɴ 
+       [𝐒𝐥𝐨𝐩𝐤 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫]**_
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -52,12 +52,5 @@ _**Wᴇ Aʀᴇ Aᴠᴀɪʟᴀʙʟᴇ Oɴ Tᴇʟᴇɢʀᴀᴍ
 
 <hr/>
 
-# Tᴇʟᴇɢʀᴀᴍ
-<p align="left">
-<a href="https://telegram.me"><img alt="Telegram" src="https://img.shields.io/badge/SlopkDevloper-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://telegram.me">
-    &nbsp;<img src="https://img.shields.io/badge/Free Movies-Group-blue?style=for-the-badge&logo=telegram" width="200" height="28">&nbsp;
-  </a>
-</p>
 
 </div>
